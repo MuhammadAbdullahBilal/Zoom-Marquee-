@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us – Advanced Theme</title>
+    <link rel="icon" href="zoom free-png.webp" type="image/x-icon">
+    <style>
+        *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Marquee Styling */
+.top-marquee, .bottom-marquee{
+    background: #007bff;
+    color: #fff;
+    padding: 10px 0;
+    font-size: 18px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* Container */
+.container{
+    width: 80%;
+    max-width: 900px;
+    margin: 40px auto;
+    text-align: center;
+}
+
+h2{
+    font-size: 32px;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.subtitle{
+    color: #666;
+    margin-bottom: 30px;
+}
+
+/* Contact Box */
+.contact-box{
+    display: flex;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+/* Left Side Info */
+.contact-info{
+    width: 40%;
+    background: #007bff;
+    color: white;
+    padding: 30px;
+    text-align: left;
+}
+
+.contact-info h3{
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.contact-info p{
+    font-size: 16px;
+    margin: 10px 0;
+}
+
+/* Right Side Form */
+.contact-form{
+    width: 60%;
+    padding: 30px;
+}
+
+.contact-form input,
+.contact-form textarea{
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.contact-form textarea{
+    height: 140px;
+}
+
+button{
+    width: 100%;
+    padding: 12px;
+    background: #007bff;
+    border: none;
+    color: #fff;
+    font-size: 18px;
+    cursor: pointer;
+    border-radius: 8px;
+    margin-top: 10px;
+}
+
+button:hover{
+    background: #0056b3;
+}
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Top Marquee -->
+    <marquee class="top-marquee">Welcome to Our Contact Page – Get in Touch With Us Anytime!</marquee>
+
+    <div class="container">
+        <h2>Contact Us</h2>
+        <p class="subtitle">We would love to hear from you!</p>
+
+        <div class="contact-box">
+
+            <div class="contact-info">
+                <h3>Get in Touch</h3>
+                <p><strong>📍 Address:</strong> near toyota showroom canal road, Faisalabad, Pakistan</p>
+                <p><strong>📞 Phone:</strong> +92 324 6606263</p>
+            </div>
+
+            <form class="contact-form">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <input type="text" placeholder="Subject" required>
+                <textarea placeholder="Your Message" required></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+
+        </div>
+    </div>
+
+    <!-- Bottom Marquee -->
+    <marquee class="bottom-marquee" direction="right">Thank You for Visiting – Stay Connected!</marquee>
+
+</body>
+</html>

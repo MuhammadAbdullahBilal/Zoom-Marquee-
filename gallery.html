@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="zoom free-png.webp" type="image/x-icon">
+    <title>Simple Photo Gallery</title>
+    <style>
+        body {
+    font-family: Arial, sans-serif;
+    background: #f2f2f2;
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+    background-color: white;
+}
+
+h1 {
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    padding: 10px;
+}
+
+.photo {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.photo:hover {
+    transform: scale(1.05);
+}
+
+.photo img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+    </style>
+</head>
+<body>
+    <h1>Zoom Marquee Gallery</h1>
+    
+    <div class="gallery">
+        <div class="photo">
+            <img src="78695.jpeg" alt="Photo 1">
+        </div>
+        <div class="photo">
+            <img src="124575.jpeg" alt="Photo 2">
+        </div>
+        <div class="photo">
+            <img src="4556879.jpeg" alt="Photo 3">
+        </div>
+        <div class="photo">
+            <img src="7889236.jpeg" alt="Photo 4">
+        </div>
+        <div class="photo">
+            <img src="7564892.jpeg" alt="Photo 5">
+        </div>
+        <div class="photo">
+            <img src="556251777.jpg" alt="Photo 6">
+        </div>
+        <div class="photo">
+            <img src="558047261.jpg" alt="Photo 7">
+        </div>
+        <div class="photo">
+            <img src="556961581.jpg" alt="Photo 8">
+        </div>
+        <div class="photo">
+            <img src="484815452.jpg" alt="Photo 9">
+        </div>
+        <div class="photo">
+            <img src="123556.jpg" alt="Photo 10">
+        </div>
+        <div class="photo">
+            <img src="Rogan josh.655767.webp" alt="Photo 6">
+        </div>
+        <div class="photo">
+            <img src="Qorma4556.webp" alt="Photo 7">
+        </div>
+        <div class="photo">
+            <img src="images (1).jpg" alt="Photo 8">
+        </div>
+        <div class="photo">
+            <img src="vegetable.543.jpg" alt="Photo 9">
+        </div>
+        <div class="photo">
+            <img src="biyan1234.webp" alt="Photo 10">
+        </div>
+    </div>
+</body>
+</html>

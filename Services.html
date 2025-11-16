@@ -1,0 +1,89 @@
+<html>
+    <head>
+        <title>Services</title>
+        <link rel="icon" href="zoom free-png.webp" type="image/x-icon">
+        <style>
+            body{
+                background-color: burlywood;
+            }
+           .typing-box {
+    font-size: 32px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+}
+
+.cursor {
+    font-size: 32px;
+    margin-left: 5px;
+    animation: blink 0.6s infinite;
+}
+
+@keyframes blink {
+    0% { opacity: 1; }
+    50% { opacity: 0; }
+    100% { opacity: 1; }
+}
+.about {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.about-box {
+  margin: 20px auto;
+  max-width: 700px;
+  background: #f9f9f9;
+  padding: 15px;
+  border-radius: 10px;
+}
+        </style>
+    </head>
+    <body>
+       <main>
+        <div class="typing-box">
+            <span id="typing"></span>
+            <span class="cursor">|</span>
+        </div>
+        <!-- About Section -->
+    <section class="about">
+        <h1>About Us</h1>
+  
+        <div class="about-box">
+          <h2>Expo</h2>
+          <p>Expo is an annual exhibition showcasing creative innovations, modern design, and cultural highlights.</p>
+          <img src="76547780.jpg" height="230" alt="">
+        </div>
+  
+        <div class="about-box">
+          <h2>Wedding Days</h2>
+          <p>Wedding Days in the Marquee create a magical and elegant atmosphere blending luxury décor, soft lighting, and joyful celebrations.</p>
+          <img src="8532114.webp" height="230" alt="">
+        </div>
+  
+        <div class="about-box">
+          <h2>Qualinight</h2>
+          <p>Qualinight offers stylish and comfortable nightwear with soft fabrics and elegant patterns for peaceful nights.</p>
+          <img src="images.jpg" height="230" alt="">
+        </div>
+      </section>
+       </main>
+       
+       <script>
+        const text = "Well Come to your Zoom Marquee We provide Services in such as Expo Wedding Event & Qualinight!";
+let index = 0;
+
+function typingEffect() {
+    document.getElementById("typing").innerText = text.slice(0, index);
+
+    index++;
+
+    if (index <= text.length) {
+        setTimeout(typingEffect, 100);
+    }
+}
+
+typingEffect();
+
+       </script>
+    </body>
+</html>

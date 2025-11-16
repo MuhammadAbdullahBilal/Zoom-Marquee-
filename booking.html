@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta-name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking Office – Advanced Theme</title>
+    <style>
+        *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Marquee Styling */
+.top-marquee, .bottom-marquee{
+    background: #ff6600;
+    color: #fff;
+    padding: 10px 0;
+    font-size: 18px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/* Main Container */
+.container{
+    width: 80%;
+    max-width: 900px;
+    margin: 40px auto;
+    text-align: center;
+}
+
+h2{
+    font-size: 32px;
+    color: #222;
+    margin-bottom: 10px;
+}
+
+.subtitle{
+    color: #666;
+    margin-bottom: 30px;
+}
+
+/* Booking Section */
+.booking-box{
+    display: flex;
+    background: #ffffff;
+    border-radius: 14px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+/* Left: Booking Info */
+.booking-info{
+    width: 40%;
+    background: #ff6600;
+    color: white;
+    padding: 30px;
+    text-align: left;
+}
+
+.booking-info h3{
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.booking-info p{
+    font-size: 16px;
+    margin: 10px 0;
+}
+
+/* Right: Booking Form */
+.booking-form{
+    width: 60%;
+    padding: 30px;
+}
+
+.booking-form input,
+.booking-form textarea{
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.booking-form textarea{
+    height: 140px;
+}
+
+button{
+    width: 100%;
+    padding: 12px;
+    background: #ff6600;
+    border: none;
+    color: #fff;
+    font-size: 18px;
+    cursor: pointer;
+    border-radius: 8px;
+    margin-top: 10px;
+}
+
+button:hover{
+    background: #cc5200;
+}
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Top Marquee -->
+    <marquee class="top-marquee">Welcome to Our Booking Office — Book Your Tickets Easily!</marquee>
+
+    <div class="container">
+        <h2>Booking Office</h2>
+        <p class="subtitle">Fast • Easy • Reliable Booking Service</p>
+
+        <div class="booking-box">
+
+            <!-- Left Booking Info -->
+            <div class="booking-info">
+                <h3>Office Information</h3>
+                <p><strong>📍 Location:</strong> near toyota showroom canal road, Faisalabad, Pakistan</p>
+                <p><strong>📞 Contact:</strong> +92 324 6606263</p>
+                <p><strong>🕒 Timing:</strong> 11:00 AM - 11:00 PM</p>
+                <p><strong>🚌 Services:</strong> Bus • Van • Hiace • Online Reservation</p>
+            </div>
+
+            <!-- Right Booking Form -->
+            <form class="booking-form">
+                <input type="text" placeholder="Full Name" required>
+                <input type="text" placeholder="From City" required>
+                <input type="text" placeholder="To City" required>
+                <input type="date" required>
+                <input type="number" placeholder="No. of Tickets" required>
+                <textarea placeholder="Additional Notes"></textarea>
+                <button type="submit">Book Now</button>
+            </form>
+
+        </div>
+    </div>
+
+    <!-- Bottom Marquee -->
+    <marquee class="bottom-marquee" direction="right">Thank You for Choosing Our Booking Office — Have a Safe Journey!</marquee>
+
+</body>
+</html>

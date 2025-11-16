@@ -1,0 +1,61 @@
+<html>
+    <head>
+        <title>Wedding Shots</title>
+        <link rel="icon" href="zoom free-png.webp" type="image/x-icon">
+        <style>
+            body{
+                 background-color: aqua;
+            }
+
+            .carousel {
+  position: relative;
+  width: 250px;
+  height: 250px;
+  perspective: 1000px;
+}
+
+.carousel__container {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  transform-style: preserve-3d;
+  animation: rotate 20s linear infinite;
+}
+
+.carousel__container span {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  transform: rotateY(calc(var(--i) * 72deg)) translateZ(250px);
+}
+
+.carousel__container img {
+  width: 100%;
+  height: 100%;
+  border-radius: 15px;
+  object-fit: cover;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+}
+
+@keyframes rotate {
+  from { transform: rotateY(0deg); }
+  to { transform: rotateY(360deg); }
+}
+
+        </style>
+    </head>
+    <body>
+        <h1>Welcome to Wedding & Couple Shots in his Zoom Marquee</h1>
+        <header>
+            <div class="carousel__container">
+                <span style="--i:1;"><img src="124575.jpeg" alt="Image 1"></span>
+                <span style="--i:2;"><img src="4556879.jpeg" alt="Image 2"></span>
+                <span style="--i:3;"><img src="7564892.jpeg" alt="Image 3"></span>
+                <span style="--i:4;"><img src="7889236.jpeg" alt="Image 4"></span>
+                <span style="--i:5;"><img src="568977.jpeg" alt="Image 5"></span>
+              </div>
+        </header>
+    </body>
+</html>
